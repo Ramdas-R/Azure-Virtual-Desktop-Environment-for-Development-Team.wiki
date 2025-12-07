@@ -29,4 +29,5 @@ Centralized management of applications and profiles.
 Secure and compliant environment for developers.
 High availability and disaster recovery readiness.
 Scalable design for future growth.
-![alt](url)
+
+<img width="975" height="650" alt="image" src="https://github.com/user-attachments/assets/beff8139-b1e0-4076-9041-45d21902a9a1" />
