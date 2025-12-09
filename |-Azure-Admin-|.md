@@ -1,1 +1,0 @@
-## Ramdas Rathod | Cognizant | Azure Admin |
