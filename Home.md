@@ -30,3 +30,5 @@ This project implements a secure, cloud-only virtual desktop infrastructure (VDI
 * Profile Management (ProfileUnity integration)
 * Device Management (Intune policies)
 * Security & Monitoring (Alerts, Logs, Access Reviews)
+
+<img width="975" height="650" alt="image" src="https://github.com/user-attachments/assets/64f96714-73d9-4675-8877-a2c0fc0b7ddc" />
