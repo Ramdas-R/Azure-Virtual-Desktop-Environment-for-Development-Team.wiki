@@ -1,4 +1,4 @@
-# Phase 7: Security & Monitoring,
+# Phase 7: Security & Monitoring
 with exact portal steps, health checks, and alerting. Everything below assumes your profiles are managed by ProfileUnity and stored on Azure Files with Microsoft Entra Kerberos authentication.
 
 ## Phase 7 — Security & Monitoring (ProfileUnity)
